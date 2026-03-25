@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>经典名著阅读 | 品味文学之美</title>
+  <link rel="stylesheet" href="css/C.css">
+  <style>
+    .page { display: block !important; }
+  </style>
+</head>
+<body>
+	
+  <header class="navbar">
+    <div class="container">
+		<div class="time-display">
+		  <span class="current-time"></span>
+		  <span class="current-date"></span>
+		</div>
+      <div class="logo">
+        <img src="img/logo.jpg" alt="名著阅读馆Logo" class="logo-img">
+        <h1 class="logo-text">名著阅读馆</h1>
+      </div>
+      <nav class="nav-menu">
+        <ul class="menu-main">
+          <li class="active"><a href="index.html">首页</a></li>
+          <li class="dropdown">
+            <a href="javascript:void(0)">名著分类</a>
+            <ul class="dropdown-menu">
+              <li><a href="chinese.html">中国名著</a></li>
+              <li><a href="foreign.html">外国名著</a></li>
+              <li><a href="modern.html">现代小说</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="page-container">
+    <section id="home" class="page active">
+      <div class="carousel-section">
+        <div class="carousel-container">
+          <div class="carousel-slide active">
+            <img src="img/红楼梦.jpg" alt="红楼梦">
+          </div>
+          <div class="carousel-slide">
+            <img src="img/百年孤独.jpg" alt="百年孤独">
+          </div>
+          <div class="carousel-slide">
+            <img src="img/西游记.jpg" alt="西游记">
+          </div>
+          <div class="carousel-slide">
+            <img src="img/图1.jpg" alt="哈姆雷特">
+          </div>
+          <div class="carousel-slide">
+            <img src="img/图2.jpg" alt="围城">
+          </div>
+          <div class="carousel-slide">
+            <img src="img/图3.jpg" alt="战争与和平">
+          </div>
+        </div>
+          <button class="carousel-btn prev-btn">&lt;</button>
+          <button class="carousel-btn next-btn">&gt;</button>
+          <div class="carousel-indicators">
+            <button class="active" data-index="0"></button>
+            <button data-index="1"></button>
+            <button data-index="2"></button>
+          </div>
+        </div>
+      </div>
+      <div class="category-section">
+        <div class="container">
+          <h2 class="section-title">名著分类</h2>
+          <div class="category-grid">
+            <div class="category-card">
+              <div class="card-img">
+                <img src="img/中国名著.jpg" alt="中国名著">
+              </div>
+              <div class="card-content">
+                <h3>中国名著</h3>
+                <p>包含四大名著、史记、论语等经典著作</p>
+                <a href="chinese.html" class="card-btn">查看更多</a>
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="card-img">
+                <img src="img/外国名著.jpg" alt="外国名著">
+              </div>
+              <div class="card-content">
+                <h3>外国名著</h3>
+                <p>莎士比亚、托尔斯泰、海明威等大师作品</p>
+                <a href="foreign.html" class="card-btn">查看更多</a>
+              </div>
+            </div>
+            <div class="category-card">
+              <div class="card-img">
+                <img src="img/现代小说.jpg" alt="现代小说">
+              </div>
+              <div class="card-content">
+                <h3>现代小说</h3>
+                <p>反映当代社会的优秀小说作品</p>
+                <a href="modern.html" class="card-btn">查看更多</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-section">
+        <div class="container">
+          <h2 class="section-title">关于我们</h2>
+          <div class="about-content">
+            <p>名著阅读馆致力于为广大读者提供优质的名著阅读资源，让经典文学触手可及。我们精选中外经典名著，涵盖各种题材和风格，满足不同读者的阅读需求。</p>
+            <p>无论你是文学爱好者，还是学生群体，都能在这里找到适合自己的经典著作。让我们一起走进文学的世界，感受文字的魅力。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy;名著阅读馆</p>
+	  <p>20246180201 严燕茹制作</p>
+    </div>
+  </footer>
+  <script src="js/jquery-3.6.0.js"></script>
+  <script src="js/J.js"></script>
+</body>
+</html>
